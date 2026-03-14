@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-03-13T13:07:28.402805+00:00",
+  "items": [
+    {
+      "memory_id": "conv_tests_dir",
+      "memory_kind": "convention",
+      "score": 0.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "confidence": 0.5,
+      "state": "active",
+      "last_feedback_at": "2026-03-13T03:44:51.522817+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "keep"
+    },
+    {
+      "memory_id": "conv_typescript",
+      "memory_kind": "convention",
+      "score": 0.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "confidence": 0.5,
+      "state": "active",
+      "last_feedback_at": "2026-03-13T03:44:51.522817+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "keep"
+    },
+    {
+      "memory_id": "episodic_job_summary:0f407687-7e71-4e6f-a946-412a9f96b73f",
+      "memory_kind": "episodic",
+      "score": 0.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "confidence": 0.5,
+      "state": "active",
+      "last_feedback_at": "2026-03-13T03:44:51.522817+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "keep"
+    },
+    {
+      "memory_id": "improvement_strategy:0f407687-7e71-4e6f-a946-412a9f96b73f",
+      "memory_kind": "decision",
+      "score": 0.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "confidence": 0.5,
+      "state": "active",
+      "last_feedback_at": "2026-03-13T03:44:51.522817+00:00",
+      "last_routes": [
+        "coder",
+        "planner"
+      ],
+      "last_verdict": "keep"
+    },
+    {
+      "memory_id": "conv_lucide_react",
+      "memory_kind": "convention",
+      "score": -1.0,
+      "usage_count": 3,
+      "positive_count": 1,
+      "negative_count": 1,
+      "neutral_count": 1,
+      "confidence": 0.44,
+      "state": "decayed",
+      "last_feedback_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_routes": [
+        "coder"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_readme",
+      "memory_kind": "convention",
+      "score": -1.0,
+      "usage_count": 5,
+      "positive_count": 1,
+      "negative_count": 2,
+      "neutral_count": 2,
+      "confidence": 0.41,
+      "state": "decayed",
+      "last_feedback_at": "2026-03-13T09:00:09.943086+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_component_tsx",
+      "memory_kind": "convention",
+      "score": -2.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "confidence": 0.37,
+      "state": "decayed",
+      "last_feedback_at": "2026-03-13T06:01:54.105635+00:00",
+      "last_routes": [
+        "coder"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_js_test_pattern",
+      "memory_kind": "convention",
+      "score": -2.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "confidence": 0.37,
+      "state": "decayed",
+      "last_feedback_at": "2026-03-13T05:54:43.548793+00:00",
+      "last_routes": [
+        "coder"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_src_components_dir",
+      "memory_kind": "convention",
+      "score": -2.0,
+      "usage_count": 1,
+      "positive_count": 0,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "confidence": 0.37,
+      "state": "decayed",
+      "last_feedback_at": "2026-03-13T05:05:24.239770+00:00",
+      "last_routes": [
+        "coder"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "memory_kind": "episodic",
+      "score": -6.0,
+      "usage_count": 20,
+      "positive_count": 5,
+      "negative_count": 12,
+      "neutral_count": 3,
+      "confidence": 0.05,
+      "state": "banned",
+      "last_feedback_at": "2026-03-13T13:07:28.402805+00:00",
+      "last_routes": [
+        "coder",
+        "generated",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "memory_kind": "decision",
+      "score": -6.0,
+      "usage_count": 20,
+      "positive_count": 5,
+      "negative_count": 12,
+      "neutral_count": 3,
+      "confidence": 0.05,
+      "state": "banned",
+      "last_feedback_at": "2026-03-13T13:07:28.402805+00:00",
+      "last_routes": [
+        "coder",
+        "generated",
+        "planner"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_jest",
+      "memory_kind": "convention",
+      "score": -6.0,
+      "usage_count": 19,
+      "positive_count": 5,
+      "negative_count": 12,
+      "neutral_count": 2,
+      "confidence": 0.05,
+      "state": "banned",
+      "last_feedback_at": "2026-03-13T13:07:28.402805+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "decay"
+    },
+    {
+      "memory_id": "conv_react_native",
+      "memory_kind": "convention",
+      "score": -6.0,
+      "usage_count": 19,
+      "positive_count": 5,
+      "negative_count": 12,
+      "neutral_count": 2,
+      "confidence": 0.05,
+      "state": "banned",
+      "last_feedback_at": "2026-03-13T13:07:28.402805+00:00",
+      "last_routes": [
+        "coder",
+        "planner",
+        "reviewer"
+      ],
+      "last_verdict": "decay"
+    }
+  ]
+}

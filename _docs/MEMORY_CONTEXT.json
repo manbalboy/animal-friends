@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-03-13T13:07:28.432475+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "repository": "manbalboy/agent-hub",
+  "source": "db",
+  "planner_context": [
+    {
+      "kind": "episodic",
+      "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "signals": {
+        "strategy": "test_hardening",
+        "overall": 4.11,
+        "maturity_level": "mvp",
+        "persistent_low_categories": []
+      }
+    },
+    {
+      "kind": "decision",
+      "id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "summary": "test_hardening",
+      "strategy": "test_hardening",
+      "strategy_focus": "testing",
+      "change_reasons": [
+        "동일 이슈 'issue_a3cd4778fc'가 최근 3회 내 2회 이상 반복됨",
+        "최근 3회 점수 정체 감지 (4.11, 4.22, 4.11) — 변화폭 ≤ 0.15",
+        "평가 우선/안정성 보호 원칙 기준에서 품질 근거가 부족함"
+      ],
+      "selected_task_titles": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "kind": "convention",
+      "id": "conv_react_native",
+      "summary": "App layer is based on React Native",
+      "type": "framework",
+      "confidence": 0.92,
+      "evidence_paths": [
+        "package.json"
+      ]
+    },
+    {
+      "kind": "convention",
+      "id": "conv_jest",
+      "summary": "Unit/integration tests use Jest",
+      "type": "testing",
+      "confidence": 0.88,
+      "evidence_paths": [
+        "package.json"
+      ]
+    }
+  ],
+  "reviewer_context": [
+    {
+      "kind": "episodic",
+      "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "signals": {
+        "strategy": "test_hardening",
+        "overall": 4.11,
+        "maturity_level": "mvp",
+        "persistent_low_categories": []
+      }
+    },
+    {
+      "kind": "convention",
+      "id": "conv_react_native",
+      "summary": "App layer is based on React Native",
+      "type": "framework",
+      "confidence": 0.92,
+      "evidence_paths": [
+        "package.json"
+      ]
+    },
+    {
+      "kind": "convention",
+      "id": "conv_jest",
+      "summary": "Unit/integration tests use Jest",
+      "type": "testing",
+      "confidence": 0.88,
+      "evidence_paths": [
+        "package.json"
+      ]
+    }
+  ],
+  "coder_context": [
+    {
+      "kind": "decision",
+      "id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "summary": "test_hardening",
+      "strategy": "test_hardening",
+      "strategy_focus": "testing",
+      "change_reasons": [
+        "동일 이슈 'issue_a3cd4778fc'가 최근 3회 내 2회 이상 반복됨",
+        "최근 3회 점수 정체 감지 (4.11, 4.22, 4.11) — 변화폭 ≤ 0.15",
+        "평가 우선/안정성 보호 원칙 기준에서 품질 근거가 부족함"
+      ],
+      "selected_task_titles": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "kind": "episodic",
+      "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "signals": {
+        "strategy": "test_hardening",
+        "overall": 4.11,
+        "maturity_level": "mvp",
+        "persistent_low_categories": []
+      }
+    },
+    {
+      "kind": "convention",
+      "id": "conv_react_native",
+      "summary": "App layer is based on React Native",
+      "type": "framework",
+      "confidence": 0.92,
+      "evidence_paths": [
+        "package.json"
+      ]
+    },
+    {
+      "kind": "convention",
+      "id": "conv_jest",
+      "summary": "Unit/integration tests use Jest",
+      "type": "testing",
+      "confidence": 0.88,
+      "evidence_paths": [
+        "package.json"
+      ]
+    }
+  ]
+}

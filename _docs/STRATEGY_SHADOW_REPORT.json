@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-03-13T13:07:28.434212+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "app_code": "baby-b",
+  "repository": "manbalboy/agent-hub",
+  "enabled": true,
+  "selected_strategy": "test_hardening",
+  "selected_focus": "testing",
+  "shadow_strategy": "test_hardening",
+  "shadow_focus": "testing",
+  "diverged": false,
+  "decision_mode": "memory_confirms_current",
+  "decision_reason": "memory evidence가 현재 전략을 뒤집을 정도로 강하지 않습니다.",
+  "confidence": 0.67,
+  "selected_strategy_score": 0.35,
+  "shadow_strategy_score": 0.35,
+  "strategy_inputs": {
+    "maturity_level": "mvp",
+    "maturity_progression": "unchanged",
+    "quality_trend_direction": "stable",
+    "quality_gate_passed": true,
+    "persistent_low_categories": [],
+    "stagnant_categories": [
+      "code_quality",
+      "architecture_structure",
+      "maintainability",
+      "usability",
+      "test_coverage",
+      "error_state_handling",
+      "empty_state_handling",
+      "loading_state_handling"
+    ]
+  },
+  "scores_by_strategy": {
+    "test_hardening": 0.35
+  },
+  "evidence_count": 5,
+  "evidence": [
+    {
+      "memory_id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "route": "planner",
+      "kind": "episodic",
+      "recommended_strategy": "test_hardening",
+      "reason": "episodic memory의 당시 개선 전략",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "weight": 0.0,
+      "ranking_state": "banned",
+      "ranking_score": -6.0,
+      "ranking_confidence": 0.05
+    },
+    {
+      "memory_id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "route": "planner",
+      "kind": "decision",
+      "recommended_strategy": "test_hardening",
+      "reason": "과거 decision memory에서 동일 전략을 선택함",
+      "summary": "test_hardening",
+      "weight": 0.0,
+      "ranking_state": "banned",
+      "ranking_score": -6.0,
+      "ranking_confidence": 0.05
+    },
+    {
+      "memory_id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "route": "reviewer",
+      "kind": "episodic",
+      "recommended_strategy": "test_hardening",
+      "reason": "episodic memory의 당시 개선 전략",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "weight": 0.0,
+      "ranking_state": "banned",
+      "ranking_score": -6.0,
+      "ranking_confidence": 0.05
+    },
+    {
+      "memory_id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "route": "coder",
+      "kind": "decision",
+      "recommended_strategy": "test_hardening",
+      "reason": "과거 decision memory에서 동일 전략을 선택함",
+      "summary": "test_hardening",
+      "weight": 0.0,
+      "ranking_state": "banned",
+      "ranking_score": -6.0,
+      "ranking_confidence": 0.05
+    },
+    {
+      "memory_id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "route": "coder",
+      "kind": "episodic",
+      "recommended_strategy": "test_hardening",
+      "reason": "episodic memory의 당시 개선 전략",
+      "summary": "strategy=test_hardening, overall=4.11, maturity=mvp",
+      "weight": 0.0,
+      "ranking_state": "banned",
+      "ranking_score": -6.0,
+      "ranking_confidence": 0.05
+    }
+  ]
+}

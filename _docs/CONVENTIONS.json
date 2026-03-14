@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-03-13T13:07:28.402805+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "app_code": "baby-b",
+  "repository": "manbalboy/agent-hub",
+  "detected_stack": [
+    "jest",
+    "node",
+    "react",
+    "react-native",
+    "typescript"
+  ],
+  "rules": [
+    {
+      "id": "conv_component_tsx",
+      "type": "language",
+      "rule": "Component implementations prefer .tsx files",
+      "evidence_paths": [
+        "src/components/actions/BackButton.tsx",
+        "src/components/actions/PrimaryButton.tsx",
+        "src/components/cards/AnimalCard.tsx"
+      ],
+      "confidence": 0.76
+    },
+    {
+      "id": "conv_jest",
+      "type": "testing",
+      "rule": "Unit/integration tests use Jest",
+      "evidence_paths": [
+        "package.json"
+      ],
+      "confidence": 0.88
+    },
+    {
+      "id": "conv_js_test_pattern",
+      "type": "testing",
+      "rule": "Frontend tests use *.test.* or *.spec.* naming",
+      "evidence_paths": [
+        "tests/data/localAnimalRepository.test.ts",
+        "tests/ui/tokens.test.ts",
+        "tests/viewmodels/useAnimalExperience.test.ts"
+      ],
+      "confidence": 0.76
+    },
+    {
+      "id": "conv_node_runtime",
+      "type": "runtime",
+      "rule": "Node package manifest is package.json",
+      "evidence_paths": [
+        "package.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "conv_react",
+      "type": "framework",
+      "rule": "UI layer is based on React",
+      "evidence_paths": [
+        "package.json"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "conv_react_native",
+      "type": "framework",
+      "rule": "App layer is based on React Native",
+      "evidence_paths": [
+        "package.json"
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "conv_readme",
+      "type": "documentation",
+      "rule": "Repository keeps top-level README.md",
+      "evidence_paths": [
+        "README.md"
+      ],
+      "confidence": 0.66
+    },
+    {
+      "id": "conv_src_components_dir",
+      "type": "ui_structure",
+      "rule": "Reusable UI components live under src/components/",
+      "evidence_paths": [
+        "src/components"
+      ],
+      "confidence": 0.82
+    },
+    {
+      "id": "conv_src_dir",
+      "type": "filesystem",
+      "rule": "Primary source files live under src/",
+      "evidence_paths": [
+        "src"
+      ],
+      "confidence": 0.72
+    },
+    {
+      "id": "conv_tests_dir",
+      "type": "filesystem",
+      "rule": "Tests live under tests/",
+      "evidence_paths": [
+        "tests"
+      ],
+      "confidence": 0.74
+    },
+    {
+      "id": "conv_typescript",
+      "type": "language",
+      "rule": "Source is authored in TypeScript",
+      "evidence_paths": [
+        "package.json",
+        "tsconfig.json"
+      ],
+      "confidence": 0.86
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "animal": {
+    "dog": {
+      "name": "Dog",
+      "soundText": "Woof!",
+      "voiceText": "Dog"
+    },
+    "cat": {
+      "name": "Cat",
+      "soundText": "Meow~",
+      "voiceText": "Cat"
+    },
+    "cow": {
+      "name": "Cow",
+      "soundText": "Moo~",
+      "voiceText": "Cow"
+    },
+    "pig": {
+      "name": "Pig",
+      "soundText": "Oink!",
+      "voiceText": "Pig"
+    },
+    "chicken": {
+      "name": "Chicken",
+      "soundText": "Cluck!",
+      "voiceText": "Chicken"
+    },
+    "lion": {
+      "name": "Lion",
+      "soundText": "Roar!",
+      "voiceText": "Lion"
+    },
+    "elephant": {
+      "name": "Elephant",
+      "soundText": "Toot~",
+      "voiceText": "Elephant"
+    },
+    "sheep": {
+      "name": "Sheep",
+      "soundText": "Baa~",
+      "voiceText": "Sheep"
+    },
+    "horse": {
+      "name": "Horse",
+      "soundText": "Neigh~",
+      "voiceText": "Horse"
+    },
+    "monkey": {
+      "name": "Monkey",
+      "soundText": "Ooh ooh aah aah!",
+      "voiceText": "Monkey"
+    }
+  },
+  "ui": {
+    "loading": "Loading animal friends...",
+    "errorTitle": "Oops! Something went wrong.",
+    "errorMessage": "Failed to load data.",
+    "retry": "Retry",
+    "back": "Back",
+    "replay": "Replay"
+  }
+}

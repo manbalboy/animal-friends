@@ -1,0 +1,9 @@
+appId: com.anonymous.animalfriends
+name: 다시 듣기 버튼 동작 확인
+---
+- launchApp
+- tapOn: "ko"
+- tapOn: "강아지"
+- assertVisible: "다시 듣기"
+- tapOn: "다시 듣기"
+- assertVisible: "듣는 중이야"

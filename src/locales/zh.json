@@ -1,0 +1,62 @@
+{
+  "animal": {
+    "dog": {
+      "name": "狗",
+      "soundText": "汪汪！",
+      "voiceText": "小狗"
+    },
+    "cat": {
+      "name": "猫",
+      "soundText": "喵~",
+      "voiceText": "小猫"
+    },
+    "cow": {
+      "name": "牛",
+      "soundText": "哞~",
+      "voiceText": "奶牛"
+    },
+    "pig": {
+      "name": "猪",
+      "soundText": "哼哼！",
+      "voiceText": "小猪"
+    },
+    "chicken": {
+      "name": "鸡",
+      "soundText": "咯咯哒！",
+      "voiceText": "小鸡"
+    },
+    "lion": {
+      "name": "狮子",
+      "soundText": "吼！",
+      "voiceText": "狮子"
+    },
+    "elephant": {
+      "name": "大象",
+      "soundText": "嘟嘟~",
+      "voiceText": "大象"
+    },
+    "sheep": {
+      "name": "羊",
+      "soundText": "咩~",
+      "voiceText": "小羊"
+    },
+    "horse": {
+      "name": "马",
+      "soundText": "嘶~",
+      "voiceText": "小马"
+    },
+    "monkey": {
+      "name": "猴子",
+      "soundText": "吱吱唧唧！",
+      "voiceText": "猴子"
+    }
+  },
+  "ui": {
+    "loading": "正在加载动物朋友...",
+    "errorTitle": "哎呀！出现了一些问题。",
+    "errorMessage": "加载数据失败。",
+    "retry": "重试",
+    "back": "返回",
+    "replay": "再听一次"
+  }
+}

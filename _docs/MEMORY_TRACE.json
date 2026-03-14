@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-03-13T13:07:28.432475+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "enabled": true,
+  "source": "db",
+  "fallback_used": false,
+  "repository": "manbalboy/agent-hub",
+  "corpus_counts": {
+    "episodic": 5,
+    "decisions": 5,
+    "failure_patterns": 0,
+    "conventions": 2
+  },
+  "selected_total": 4,
+  "selected_memory_ids": [
+    "conv_jest",
+    "conv_react_native",
+    "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+    "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35"
+  ],
+  "routes": {
+    "planner": {
+      "selected_count": 4,
+      "selected_ids": [
+        "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+        "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+        "conv_react_native",
+        "conv_jest"
+      ],
+      "kind_counts": {
+        "episodic": 1,
+        "decision": 1,
+        "convention": 2
+      },
+      "selected_items": [
+        {
+          "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+          "kind": "episodic",
+          "summary": "strategy=test_hardening, overall=4.11, maturity=mvp"
+        },
+        {
+          "id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+          "kind": "decision",
+          "summary": "test_hardening"
+        },
+        {
+          "id": "conv_react_native",
+          "kind": "convention",
+          "summary": "App layer is based on React Native"
+        },
+        {
+          "id": "conv_jest",
+          "kind": "convention",
+          "summary": "Unit/integration tests use Jest"
+        }
+      ]
+    },
+    "reviewer": {
+      "selected_count": 3,
+      "selected_ids": [
+        "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+        "conv_react_native",
+        "conv_jest"
+      ],
+      "kind_counts": {
+        "episodic": 1,
+        "convention": 2
+      },
+      "selected_items": [
+        {
+          "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+          "kind": "episodic",
+          "summary": "strategy=test_hardening, overall=4.11, maturity=mvp"
+        },
+        {
+          "id": "conv_react_native",
+          "kind": "convention",
+          "summary": "App layer is based on React Native"
+        },
+        {
+          "id": "conv_jest",
+          "kind": "convention",
+          "summary": "Unit/integration tests use Jest"
+        }
+      ]
+    },
+    "coder": {
+      "selected_count": 4,
+      "selected_ids": [
+        "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+        "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+        "conv_react_native",
+        "conv_jest"
+      ],
+      "kind_counts": {
+        "decision": 1,
+        "episodic": 1,
+        "convention": 2
+      },
+      "selected_items": [
+        {
+          "id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+          "kind": "decision",
+          "summary": "test_hardening"
+        },
+        {
+          "id": "episodic_job_summary:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+          "kind": "episodic",
+          "summary": "strategy=test_hardening, overall=4.11, maturity=mvp"
+        },
+        {
+          "id": "conv_react_native",
+          "kind": "convention",
+          "summary": "App layer is based on React Native"
+        },
+        {
+          "id": "conv_jest",
+          "kind": "convention",
+          "summary": "Unit/integration tests use Jest"
+        }
+      ]
+    }
+  }
+}

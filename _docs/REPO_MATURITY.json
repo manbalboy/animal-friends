@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-03-13T13:07:28.288700+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "level": "mvp",
+  "score": 86,
+  "previous_level": "mvp",
+  "progression": "unchanged",
+  "quality_gate_passed": true,
+  "evidence": {
+    "overall": 4.11,
+    "source_file_count": 51,
+    "generated_doc_count": 8,
+    "test_file_count": 20,
+    "test_report_count": 2,
+    "blocked_principles": 0,
+    "categories_below_threshold": 1
+  }
+}

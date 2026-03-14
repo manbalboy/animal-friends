@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dog",
+    "name": "animal.dog.name",
+    "emoji": "🐶",
+    "soundText": "animal.dog.soundText",
+    "voiceText": "animal.dog.voiceText"
+  },
+  {
+    "id": "cat",
+    "name": "animal.cat.name",
+    "emoji": "🐱",
+    "soundText": "animal.cat.soundText",
+    "voiceText": "animal.cat.voiceText"
+  },
+  {
+    "id": "cow",
+    "name": "animal.cow.name",
+    "emoji": "🐮",
+    "soundText": "animal.cow.soundText",
+    "voiceText": "animal.cow.voiceText"
+  },
+  {
+    "id": "pig",
+    "name": "animal.pig.name",
+    "emoji": "🐷",
+    "soundText": "animal.pig.soundText",
+    "voiceText": "animal.pig.voiceText"
+  },
+  {
+    "id": "chicken",
+    "name": "animal.chicken.name",
+    "emoji": "🐔",
+    "soundText": "animal.chicken.soundText",
+    "voiceText": "animal.chicken.voiceText"
+  },
+  {
+    "id": "lion",
+    "name": "animal.lion.name",
+    "emoji": "🦁",
+    "soundText": "animal.lion.soundText",
+    "voiceText": "animal.lion.voiceText"
+  },
+  {
+    "id": "elephant",
+    "name": "animal.elephant.name",
+    "emoji": "🐘",
+    "soundText": "animal.elephant.soundText",
+    "voiceText": "animal.elephant.voiceText"
+  },
+  {
+    "id": "sheep",
+    "name": "animal.sheep.name",
+    "emoji": "🐑",
+    "soundText": "animal.sheep.soundText",
+    "voiceText": "animal.sheep.voiceText"
+  },
+  {
+    "id": "horse",
+    "name": "animal.horse.name",
+    "emoji": "🐴",
+    "soundText": "animal.horse.soundText",
+    "voiceText": "animal.horse.voiceText"
+  },
+  {
+    "id": "monkey",
+    "name": "animal.monkey.name",
+    "emoji": "🐵",
+    "soundText": "animal.monkey.soundText",
+    "voiceText": "animal.monkey.voiceText"
+  }
+]

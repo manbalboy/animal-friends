@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcrun simctl:*)",
+      "Bash(emulator -list-avds)",
+      "Bash($ANDROID_HOME/emulator/emulator -list-avds)",
+      "Bash(java -version)",
+      "Read(//Users/jeonghun/study/baby-b/manbalboy__agent-hub/$ANDROID_HOME/**)",
+      "Bash(bash)",
+      "Bash(export PATH=\"$PATH\":\"$HOME/.maestro/bin\")",
+      "Bash(maestro --version)"
+    ]
+  }
+}

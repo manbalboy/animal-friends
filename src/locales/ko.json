@@ -1,0 +1,62 @@
+{
+  "animal": {
+    "dog": {
+      "name": "강아지",
+      "soundText": "멍멍!",
+      "voiceText": "강아지"
+    },
+    "cat": {
+      "name": "고양이",
+      "soundText": "야옹~",
+      "voiceText": "고양이"
+    },
+    "cow": {
+      "name": "소",
+      "soundText": "음머~",
+      "voiceText": "소"
+    },
+    "pig": {
+      "name": "돼지",
+      "soundText": "꿀꿀!",
+      "voiceText": "돼지"
+    },
+    "chicken": {
+      "name": "닭",
+      "soundText": "꼬끼오!",
+      "voiceText": "닭"
+    },
+    "lion": {
+      "name": "사자",
+      "soundText": "어흥!",
+      "voiceText": "사자"
+    },
+    "elephant": {
+      "name": "코끼리",
+      "soundText": "뿌우~",
+      "voiceText": "코끼리"
+    },
+    "sheep": {
+      "name": "양",
+      "soundText": "메에~",
+      "voiceText": "양"
+    },
+    "horse": {
+      "name": "말",
+      "soundText": "히잉~",
+      "voiceText": "말"
+    },
+    "monkey": {
+      "name": "원숭이",
+      "soundText": "우끼끼!",
+      "voiceText": "원숭이"
+    }
+  },
+  "ui": {
+    "loading": "동물 친구들을 불러오는 중입니다...",
+    "errorTitle": "앗! 문제가 발생했어요.",
+    "errorMessage": "데이터를 불러오는 데 실패했습니다.",
+    "retry": "다시 시도하기",
+    "back": "뒤로가기",
+    "replay": "다시 듣기"
+  }
+}

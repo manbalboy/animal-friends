@@ -1,0 +1,62 @@
+{
+  "animal": {
+    "dog": {
+      "name": "犬",
+      "soundText": "ワンワン！",
+      "voiceText": "いぬ"
+    },
+    "cat": {
+      "name": "猫",
+      "soundText": "ニャー〜",
+      "voiceText": "ねこ"
+    },
+    "cow": {
+      "name": "牛",
+      "soundText": "モー〜",
+      "voiceText": "うし"
+    },
+    "pig": {
+      "name": "豚",
+      "soundText": "ブーブー！",
+      "voiceText": "ぶた"
+    },
+    "chicken": {
+      "name": "鶏",
+      "soundText": "コケコッコー！",
+      "voiceText": "にわとり"
+    },
+    "lion": {
+      "name": "ライオン",
+      "soundText": "ガオー！",
+      "voiceText": "ライオン"
+    },
+    "elephant": {
+      "name": "象",
+      "soundText": "パオーン〜",
+      "voiceText": "ぞう"
+    },
+    "sheep": {
+      "name": "羊",
+      "soundText": "メー〜",
+      "voiceText": "ひつじ"
+    },
+    "horse": {
+      "name": "馬",
+      "soundText": "ヒヒーン〜",
+      "voiceText": "うま"
+    },
+    "monkey": {
+      "name": "猿",
+      "soundText": "ウキキ！",
+      "voiceText": "さる"
+    }
+  },
+  "ui": {
+    "loading": "動物の友達を読み込んでいます...",
+    "errorTitle": "おっと！問題が発生しました。",
+    "errorMessage": "データの読み込みに失敗しました。",
+    "retry": "再試行",
+    "back": "戻る",
+    "replay": "もう一度聞く"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-03-13T13:07:28.433524+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "enabled": false,
+  "provider": "qdrant",
+  "mode": "shadow_manifest_only",
+  "status": "disabled",
+  "repository": "manbalboy/agent-hub",
+  "execution_repository": "manbalboy/agent-hub",
+  "app_code": "baby-b",
+  "workflow_id": "default_product_dev_loop_v6",
+  "candidate_count": 0,
+  "candidates": [],
+  "transport": {
+    "configured": false,
+    "attempted": false,
+    "ok": false,
+    "detail": "not_configured",
+    "collection": "agenthub_memory_shadow",
+    "point_count": 0,
+    "vector_size": 64,
+    "embedding_provider": "hash",
+    "embedding_model": "hash-shadow-v1",
+    "collection_status_code": 0,
+    "upsert_status_code": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/jeonghun/study/baby-b/manbalboy__agent-hub/**)",
+      "Bash(pstree 64961)",
+      "Bash(pkill -9 -f \"expo run:android\")",
+      "Bash(export PATH=\"/Users/jeonghun/.nvm/versions/node/v20.19.4/bin:$PATH\")",
+      "Bash(echo \"EXIT: $?\")"
+    ],
+    "additionalDirectories": [
+      "/Users/jeonghun/study/baby-b/manbalboy__agent-hub/android/.gradle/caches/*"
+    ]
+  }
+}

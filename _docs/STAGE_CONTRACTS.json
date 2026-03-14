@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-03-13T12:19:47.911187+00:00",
+  "stages": [
+    {
+      "name": "idea_to_product_brief",
+      "input": [
+        "SPEC.md",
+        "SPEC.json",
+        "issue metadata"
+      ],
+      "output": [
+        "PRODUCT_BRIEF.md"
+      ],
+      "success_condition": "Goal/Problem/Target Users/Core Value/Success Metrics 섹션 존재",
+      "failure_condition": "문서 미생성 또는 핵심 섹션 누락",
+      "handoff_data": [
+        "goal",
+        "target_users",
+        "scope_inputs",
+        "success_metrics"
+      ]
+    },
+    {
+      "name": "generate_user_flows",
+      "input": [
+        "PRODUCT_BRIEF.md"
+      ],
+      "output": [
+        "USER_FLOWS.md"
+      ],
+      "success_condition": "Primary/Secondary Flow + UX State Checklist(loading/empty/error) 존재",
+      "failure_condition": "흐름 단계 또는 상태 정의 누락",
+      "handoff_data": [
+        "primary_flow_steps",
+        "secondary_flows",
+        "ux_state_checklist"
+      ]
+    },
+    {
+      "name": "define_mvp_scope",
+      "input": [
+        "PRODUCT_BRIEF.md",
+        "USER_FLOWS.md",
+        "SPEC.json"
+      ],
+      "output": [
+        "MVP_SCOPE.md"
+      ],
+      "success_condition": "In Scope / Out of Scope / Acceptance Gates 명시",
+      "failure_condition": "범위 구분 누락 또는 게이트 미정의",
+      "handoff_data": [
+        "in_scope",
+        "out_of_scope",
+        "acceptance_gates"
+      ]
+    },
+    {
+      "name": "architecture_planning",
+      "input": [
+        "MVP_SCOPE.md",
+        "USER_FLOWS.md"
+      ],
+      "output": [
+        "ARCHITECTURE_PLAN.md"
+      ],
+      "success_condition": "Layer/Component/Data Contract/Quality Gate/Loop Safety 섹션 존재",
+      "failure_condition": "아키텍처 경계나 루프 안전 규칙 누락",
+      "handoff_data": [
+        "component_boundaries",
+        "quality_gates",
+        "loop_safety_rules"
+      ]
+    },
+    {
+      "name": "project_scaffolding",
+      "input": [
+        "ARCHITECTURE_PLAN.md",
+        "MVP_SCOPE.md",
+        "SPEC.json",
+        "repo context"
+      ],
+      "output": [
+        "SCAFFOLD_PLAN.md",
+        "BOOTSTRAP_REPORT.json"
+      ],
+      "success_condition": "Repository State / Bootstrap Mode / Target Structure / Verification Checklist 존재",
+      "failure_condition": "스캐폴딩 전략 또는 레포 상태 판단 누락",
+      "handoff_data": [
+        "repository_state",
+        "bootstrap_mode",
+        "required_setup_commands"
+      ]
+    },
+    {
+      "name": "product_review",
+      "input": [
+        "REVIEW.md",
+        "TEST_REPORT_*.md",
+        "UX_REVIEW.md",
+        "ARCHITECTURE_PLAN.md"
+      ],
+      "output": [
+        "PRODUCT_REVIEW.json",
+        "REVIEW_HISTORY.json",
+        "IMPROVEMENT_BACKLOG.json",
+        "REPO_MATURITY.json",
+        "QUALITY_TREND.json"
+      ],
+      "success_condition": "9개 품질 카테고리 점수 + 개선 후보 + quality gate 생성",
+      "failure_condition": "필수 점수 누락 또는 payload validation 실패",
+      "handoff_data": [
+        "overall_score",
+        "categories_below_threshold",
+        "improvement_candidates",
+        "maturity_level",
+        "trend_direction"
+      ]
+    },
+    {
+      "name": "improvement_stage",
+      "input": [
+        "PRODUCT_REVIEW.json",
+        "REVIEW_HISTORY.json",
+        "IMPROVEMENT_BACKLOG.json"
+      ],
+      "output": [
+        "IMPROVEMENT_LOOP_STATE.json",
+        "IMPROVEMENT_PLAN.md",
+        "NEXT_IMPROVEMENT_TASKS.json"
+      ],
+      "success_condition": "반복/정체/하락 감지 + 전략 변경 여부 + 다음 작업 리스트 생성",
+      "failure_condition": "루프 가드 계산 실패 또는 개선 작업 산출물 미생성",
+      "handoff_data": [
+        "strategy",
+        "next_scope_restriction",
+        "rollback_recommended",
+        "next_tasks"
+      ]
+    }
+  ]
+}

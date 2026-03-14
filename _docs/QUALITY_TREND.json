@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-03-13T13:07:28.289593+00:00",
+  "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+  "review_round_count": 20,
+  "current_overall": 4.11,
+  "previous_overall": 4.11,
+  "delta_from_previous": 0.0,
+  "rolling_average_3": 4.15,
+  "best_overall": 4.33,
+  "worst_overall": 4.11,
+  "trend_direction": "stable",
+  "score_stagnation_detected": false,
+  "quality_regression_detected": false,
+  "maturity_level": "mvp",
+  "previous_maturity_level": "mvp",
+  "maturity_progression": "unchanged",
+  "improving_streak": 7,
+  "category_latest_scores": {
+    "code_quality": 3,
+    "architecture_structure": 5,
+    "maintainability": 5,
+    "usability": 5,
+    "ux_clarity": 2,
+    "test_coverage": 5,
+    "error_state_handling": 4,
+    "empty_state_handling": 4,
+    "loading_state_handling": 4
+  },
+  "category_deltas": {
+    "code_quality": 0,
+    "architecture_structure": 0,
+    "maintainability": 0,
+    "usability": 0,
+    "ux_clarity": 0,
+    "test_coverage": 0,
+    "error_state_handling": 0,
+    "empty_state_handling": 0,
+    "loading_state_handling": 0
+  },
+  "category_trend_direction": {
+    "code_quality": "stable",
+    "architecture_structure": "stable",
+    "maintainability": "stable",
+    "usability": "stable",
+    "ux_clarity": "stable",
+    "test_coverage": "stable",
+    "error_state_handling": "stable",
+    "empty_state_handling": "stable",
+    "loading_state_handling": "stable"
+  },
+  "persistent_low_categories": [],
+  "stagnant_categories": [
+    "code_quality",
+    "architecture_structure",
+    "maintainability",
+    "usability",
+    "test_coverage",
+    "error_state_handling",
+    "empty_state_handling",
+    "loading_state_handling"
+  ],
+  "declining_categories": []
+}

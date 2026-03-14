@@ -1,0 +1,31 @@
+appId: com.anonymous.animalfriends
+name: 여러 동물 순차 탐색
+---
+- launchApp
+- tapOn: "ko"
+- assertVisible: "동물 친구들"
+
+# 강아지 확인
+- tapOn: "강아지"
+- assertVisible: "강아지"
+- assertVisible: "다시 듣기"
+- tapOn:
+    id: "back-button"
+- assertVisible: "동물 친구들"
+
+# 고양이 확인
+- tapOn: "고양이"
+- assertVisible: "고양이"
+- assertVisible: "다시 듣기"
+- tapOn:
+    id: "back-button"
+- assertVisible: "동물 친구들"
+
+# 소 확인
+- tapOn: "소"
+- assertVisible: "소"
+- assertVisible: "다시 듣기"
+- tapOn:
+    id: "back-button"
+
+- assertVisible: "동물 친구들"

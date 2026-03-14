@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-03-13T13:07:28.287194+00:00",
+  "source_review": "/home/docker/agentHub/workspaces/baby-b/manbalboy__agent-hub/_docs/PRODUCT_REVIEW.json",
+  "items": [
+    {
+      "id": "issue_a3cd4778fc",
+      "source": "quality_score",
+      "title": "ux_clarity 점수 개선 (현재 2/5)",
+      "priority": "P1",
+      "reason": "UX_REVIEW 있음, 실패없음X, 상태체크리스트X",
+      "action": "UX_REVIEW.md 생성 또는 UX 상태 체크리스트 보강"
+    },
+    {
+      "id": "issue_a738c91aca",
+      "source": "review_todo",
+      "title": "CI/CD 실패 대비 ESCALATION 가이드라인 최신화.",
+      "priority": "P2",
+      "reason": "REVIEW.md TODO 항목",
+      "action": "REVIEW.md의 해당 TODO를 해소하는 코드 수정"
+    },
+    {
+      "id": "issue_e0a1ed4c04",
+      "source": "review_todo",
+      "title": "실제 디바이스(Android/iOS) 환경의 VoiceOver/TalkBack 등 접근성(Accessibility) 지원 구체화 및 검증.",
+      "priority": "P2",
+      "reason": "REVIEW.md TODO 항목",
+      "action": "REVIEW.md의 해당 TODO를 해소하는 코드 수정"
+    },
+    {
+      "id": "issue_e1d128f208",
+      "source": "review_todo",
+      "title": "이후 버전 업그레이드를 위한 영문 음성 지원 및 동물 퀴즈 기획 및 구현.",
+      "priority": "P2",
+      "reason": "REVIEW.md TODO 항목",
+      "action": "REVIEW.md의 해당 TODO를 해소하는 코드 수정"
+    }
+  ]
+}

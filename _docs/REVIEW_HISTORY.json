@@ -1,0 +1,463 @@
+{
+  "entries": [
+    {
+      "generated_at": "2026-03-13T03:44:51.402496+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.0,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 3,
+        "loading_state_handling": 3
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 85,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_20166a5996",
+        "issue_1cb1b40563"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T03:59:41.292363+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 2,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 3,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "usable",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_e393d8e377",
+        "issue_3937aee101",
+        "issue_04ece691af"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T04:53:53.102148+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_60832b16e0",
+        "issue_2e8c51c9dc"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T05:05:24.109034+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.22,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 88,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_cec17b148f",
+        "issue_3def05f273"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T05:54:43.408462+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.22,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 5,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 88,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_eea959bcf1",
+        "issue_6a091a911d"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T06:01:53.879135+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_0410f35fb7",
+        "issue_d817d723ef"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T06:52:00.963462+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.0,
+      "scores": {
+        "code_quality": 2,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 83,
+      "top_issue_ids": [
+        "issue_e393d8e377",
+        "issue_a3cd4778fc",
+        "issue_cf613bedf8"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T07:03:40.151311+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.56,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 3,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 5,
+        "loading_state_handling": 5
+      },
+      "maturity_level": "stable",
+      "maturity_score": 94,
+      "top_issue_ids": [
+        "issue_ff7cb6f5b0",
+        "issue_47edda54be",
+        "issue_7a0ee3869c"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T07:51:53.845835+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.44,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 5,
+        "loading_state_handling": 5
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 91,
+      "top_issue_ids": [
+        "issue_e0c38a5bb9",
+        "issue_a3cd4778fc",
+        "issue_39cabf197a"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T08:06:04.992566+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.44,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 5,
+        "loading_state_handling": 5
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 91,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_2dacd1966a",
+        "issue_2a960ad563"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T09:00:09.799004+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_b7eb1fd129",
+        "issue_9182cf2d70"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T09:09:50.317125+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.22,
+      "scores": {
+        "code_quality": 2,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 3,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 5,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "usable",
+      "maturity_score": 88,
+      "top_issue_ids": [
+        "issue_e393d8e377",
+        "issue_6299baad3e",
+        "issue_e09e7dff01"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T10:03:35.646817+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_443bf7f282",
+        "issue_8285dfd27d"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T10:14:46.507916+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.22,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 5,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 88,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_96bd9d5e98",
+        "issue_da4d350afc"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T10:59:32.478123+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.0,
+      "scores": {
+        "code_quality": 2,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 83,
+      "top_issue_ids": [
+        "issue_e393d8e377",
+        "issue_a3cd4778fc",
+        "issue_9f1859d075"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T11:14:33.474444+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.33,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 3,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 5,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "stable",
+      "maturity_score": 91,
+      "top_issue_ids": [
+        "issue_6733de9bc1",
+        "issue_b7bddf2517"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T12:02:54.005828+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_c24c5c60eb",
+        "issue_eac1fd7706"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T12:11:42.091046+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.22,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 3,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "stable",
+      "maturity_score": 90,
+      "top_issue_ids": [
+        "issue_317d6860a2",
+        "issue_2f1161619c",
+        "issue_4d8ad38a03"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T12:57:44.542232+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_98bbb5dca2",
+        "issue_c3d6ded02d"
+      ]
+    },
+    {
+      "generated_at": "2026-03-13T13:07:28.287194+00:00",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "overall": 4.11,
+      "scores": {
+        "code_quality": 3,
+        "architecture_structure": 5,
+        "maintainability": 5,
+        "usability": 5,
+        "ux_clarity": 2,
+        "test_coverage": 5,
+        "error_state_handling": 4,
+        "empty_state_handling": 4,
+        "loading_state_handling": 4
+      },
+      "maturity_level": "mvp",
+      "maturity_score": 86,
+      "top_issue_ids": [
+        "issue_a3cd4778fc",
+        "issue_a738c91aca",
+        "issue_e0a1ed4c04"
+      ]
+    }
+  ]
+}

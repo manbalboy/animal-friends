@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-03-13T13:07:28.405295+00:00",
+  "strategy": "test_hardening",
+  "strategy_focus": "testing",
+  "scope_restriction": "P1_only",
+  "strategy_inputs": {
+    "maturity_level": "mvp",
+    "maturity_progression": "unchanged",
+    "quality_trend_direction": "stable",
+    "review_round_count": 20,
+    "quality_gate_passed": true,
+    "categories_below": [
+      "ux_clarity"
+    ],
+    "persistent_low_categories": [],
+    "stagnant_categories": [
+      "code_quality",
+      "architecture_structure",
+      "maintainability",
+      "usability",
+      "test_coverage",
+      "error_state_handling",
+      "empty_state_handling",
+      "loading_state_handling"
+    ],
+    "has_test_gap": true,
+    "has_ux_gap": true,
+    "has_engineering_gap": true,
+    "overall_score": 4.11,
+    "test_score": 5,
+    "ux_score_floor": 2
+  },
+  "tasks": [
+    {
+      "task_id": "next_1",
+      "source_issue_id": "strategy_test_hardening",
+      "title": "회귀 테스트 및 테스트 전략 보강",
+      "priority": "P1",
+      "reason": "test_file_count=20, report_count=2",
+      "action": "핵심 사용자 흐름 기준 회귀 테스트를 추가하고 PLAN/리뷰 문서의 테스트 전략을 구체화",
+      "selected_by_strategy": "test_hardening",
+      "recommended_node_type": "coder_fix_from_test_report"
+    }
+  ]
+}

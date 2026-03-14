@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "decision_id": "improvement_strategy:0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "job_id": "0e4b1ed4-a395-4d9f-80a6-e4761eedea35",
+      "app_code": "baby-b",
+      "repository": "manbalboy/agent-hub",
+      "execution_repository": "manbalboy/agent-hub",
+      "workflow_id": "default_product_dev_loop_v6",
+      "issue_number": 115,
+      "issue_title": "[초초장기] 동물소리 교육앱",
+      "issue_url": "https://github.com/manbalboy/agent-hub/issues/115",
+      "generated_at": "2026-03-13T13:07:28.402805+00:00",
+      "decision_type": "improvement_strategy",
+      "chosen_strategy": "test_hardening",
+      "strategy_focus": "testing",
+      "scope_restriction": "P1_only",
+      "trigger_signals": {
+        "maturity_level": "mvp",
+        "maturity_progression": "unchanged",
+        "quality_trend_direction": "stable",
+        "review_round_count": 20,
+        "quality_gate_passed": true,
+        "categories_below": [
+          "ux_clarity"
+        ],
+        "persistent_low_categories": [],
+        "stagnant_categories": [
+          "code_quality",
+          "architecture_structure",
+          "maintainability",
+          "usability",
+          "test_coverage",
+          "error_state_handling",
+          "empty_state_handling",
+          "loading_state_handling"
+        ],
+        "has_test_gap": true,
+        "has_ux_gap": true,
+        "has_engineering_gap": true,
+        "overall_score": 4.11,
+        "test_score": 5,
+        "ux_score_floor": 2
+      },
+      "change_reasons": [
+        "동일 이슈 'issue_a3cd4778fc'가 최근 3회 내 2회 이상 반복됨",
+        "최근 3회 점수 정체 감지 (4.22, 4.11, 4.11) — 변화폭 ≤ 0.15",
+        "평가 우선/안정성 보호 원칙 기준에서 품질 근거가 부족함",
+        "반복/정체 구간에서 테스트 격차가 보입니다."
+      ],
+      "selected_task_ids": [
+        "strategy_test_hardening"
+      ],
+      "selected_task_titles": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    }
+  ]
+}

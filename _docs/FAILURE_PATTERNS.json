@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-03-13T13:07:28.402805+00:00",
+  "items": [
+    {
+      "pattern_id": "stagnant:architecture_structure",
+      "pattern_type": "stagnant_category",
+      "category": "architecture_structure",
+      "trigger": "trend_stagnation",
+      "count": 18,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:maintainability",
+      "pattern_type": "stagnant_category",
+      "category": "maintainability",
+      "trigger": "trend_stagnation",
+      "count": 18,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:test_coverage",
+      "pattern_type": "stagnant_category",
+      "category": "test_coverage",
+      "trigger": "trend_stagnation",
+      "count": 18,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:usability",
+      "pattern_type": "stagnant_category",
+      "category": "usability",
+      "trigger": "trend_stagnation",
+      "count": 18,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "low_category:ux_clarity",
+      "pattern_type": "low_category",
+      "category": "ux_clarity",
+      "trigger": "quality_gate_below_threshold",
+      "count": 15,
+      "first_seen_at": "2026-03-13T03:44:51.522817+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:loading_state_handling",
+      "pattern_type": "stagnant_category",
+      "category": "loading_state_handling",
+      "trigger": "trend_stagnation",
+      "count": 13,
+      "first_seen_at": "2026-03-13T05:05:24.239770+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "loop_guard:repeated_issue",
+      "pattern_type": "loop_guard",
+      "category": "",
+      "trigger": "repeated_issue_limit_hit",
+      "count": 9,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "loop_guard:score_stagnation",
+      "pattern_type": "loop_guard",
+      "category": "",
+      "trigger": "score_stagnation_detected",
+      "count": 9,
+      "first_seen_at": "2026-03-13T04:53:53.227999+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:code_quality",
+      "pattern_type": "stagnant_category",
+      "category": "code_quality",
+      "trigger": "trend_stagnation",
+      "count": 7,
+      "first_seen_at": "2026-03-13T05:54:43.548793+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:error_state_handling",
+      "pattern_type": "stagnant_category",
+      "category": "error_state_handling",
+      "trigger": "trend_stagnation",
+      "count": 7,
+      "first_seen_at": "2026-03-13T06:52:01.088761+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "persistent_low:ux_clarity",
+      "pattern_type": "persistent_low",
+      "category": "ux_clarity",
+      "trigger": "trend_persistent_low",
+      "count": 5,
+      "first_seen_at": "2026-03-13T05:54:43.548793+00:00",
+      "last_seen_at": "2026-03-13T10:59:32.612192+00:00",
+      "recommended_actions": [
+        "code_quality 점수 개선 (현재 2/5)",
+        "ux_clarity 점수 개선 (현재 2/5)"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:empty_state_handling",
+      "pattern_type": "stagnant_category",
+      "category": "empty_state_handling",
+      "trigger": "trend_stagnation",
+      "count": 5,
+      "first_seen_at": "2026-03-13T05:05:24.239770+00:00",
+      "last_seen_at": "2026-03-13T13:07:28.402805+00:00",
+      "recommended_actions": [
+        "회귀 테스트 및 테스트 전략 보강"
+      ]
+    },
+    {
+      "pattern_id": "stagnant:ux_clarity",
+      "pattern_type": "stagnant_category",
+      "category": "ux_clarity",
+      "trigger": "trend_stagnation",
+      "count": 5,
+      "first_seen_at": "2026-03-13T05:54:43.548793+00:00",
+      "last_seen_at": "2026-03-13T10:59:32.612192+00:00",
+      "recommended_actions": [
+        "code_quality 점수 개선 (현재 2/5)",
+        "ux_clarity 점수 개선 (현재 2/5)"
+      ]
+    },
+    {
+      "pattern_id": "low_category:code_quality",
+      "pattern_type": "low_category",
+      "category": "code_quality",
+      "trigger": "quality_gate_below_threshold",
+      "count": 4,
+      "first_seen_at": "2026-03-13T03:59:41.421789+00:00",
+      "last_seen_at": "2026-03-13T10:59:32.612192+00:00",
+      "recommended_actions": [
+        "code_quality 점수 개선 (현재 2/5)",
+        "ux_clarity 점수 개선 (현재 2/5)"
+      ]
+    },
+    {
+      "pattern_id": "loop_guard:quality_regression",
+      "pattern_type": "loop_guard",
+      "category": "",
+      "trigger": "quality_regression_detected",
+      "count": 3,
+      "first_seen_at": "2026-03-13T09:00:09.943086+00:00",
+      "last_seen_at": "2026-03-13T12:02:54.142785+00:00",
+      "recommended_actions": [
+        "ux_clarity 점수 개선 (현재 2/5)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-03-13T13:07:28.402805+00:00",
+  "same_issue_repeat_limit": 2,
+  "repeated_issue_limit_hit": true,
+  "score_stagnation_detected": true,
+  "quality_regression_detected": false,
+  "strategy_change_required": true,
+  "principle_enforcement": {
+    "blocked_principles": [],
+    "warning_principles": [
+      "principle_7_product_quality_bar"
+    ],
+    "requires_design_reset": false,
+    "requires_scope_reset": false,
+    "requires_quality_focus": true
+  },
+  "rollback": {
+    "last_known_head": "c58f278cd309692afd2edc72a4ebb814077e54fb",
+    "rollback_candidate": true
+  },
+  "strategy": "test_hardening",
+  "strategy_focus": "testing",
+  "next_scope_restriction": "P1_only",
+  "rollback_recommended": false,
+  "categories_below_threshold": [
+    "ux_clarity"
+  ],
+  "overall_score": 4.11,
+  "strategy_inputs": {
+    "maturity_level": "mvp",
+    "maturity_progression": "unchanged",
+    "quality_trend_direction": "stable",
+    "review_round_count": 20,
+    "quality_gate_passed": true,
+    "categories_below": [
+      "ux_clarity"
+    ],
+    "persistent_low_categories": [],
+    "stagnant_categories": [
+      "code_quality",
+      "architecture_structure",
+      "maintainability",
+      "usability",
+      "test_coverage",
+      "error_state_handling",
+      "empty_state_handling",
+      "loading_state_handling"
+    ],
+    "has_test_gap": true,
+    "has_ux_gap": true,
+    "has_engineering_gap": true,
+    "overall_score": 4.11,
+    "test_score": 5,
+    "ux_score_floor": 2
+  },
+  "strategy_change_reasons": [
+    "동일 이슈 'issue_a3cd4778fc'가 최근 3회 내 2회 이상 반복됨",
+    "최근 3회 점수 정체 감지 (4.22, 4.11, 4.11) — 변화폭 ≤ 0.15",
+    "평가 우선/안정성 보호 원칙 기준에서 품질 근거가 부족함",
+    "반복/정체 구간에서 테스트 격차가 보입니다."
+  ]
+}

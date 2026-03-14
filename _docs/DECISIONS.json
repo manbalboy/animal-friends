@@ -1,0 +1,10 @@
+{
+  "design_system": {
+    "locked": true,
+    "locked_at": "2026-03-13T12:32:58.791106+00:00",
+    "spec_sha256": "4b3a481cf9e994558bef6aba6c3abc363ed3fa3fd666992d61d82617df41ffbf",
+    "plan_sha256": "eea424f0c475849baea1e6fe610306afb0fbff137e4c4f9cc717d6fb5d63aa72",
+    "design_path": "/home/docker/agentHub/workspaces/baby-b/manbalboy__agent-hub/_docs/DESIGN_SYSTEM.md",
+    "note": "자동 잠금: 디자인 시스템이 1회 생성되면 반복 라운드에서 재생성을 스킵합니다."
+  }
+}

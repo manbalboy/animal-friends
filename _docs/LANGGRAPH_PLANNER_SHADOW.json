@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "available": false,
+  "status": "disabled",
+  "detail": "feature_flag_disabled",
+  "framework": "langgraph",
+  "framework_version": "",
+  "generated_at": "2026-03-13T12:59:40.370986+00:00",
+  "planning_mode": "",
+  "max_rounds": 0,
+  "round_count": 0,
+  "final_passed": false,
+  "contract_preserved": false,
+  "plan_contract": {},
+  "trace": []
+}

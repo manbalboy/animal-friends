@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "name": "동물 친구들 Design Tokens",
+    "version": "1.7.0",
+    "platform": "React Native / Expo",
+    "designIntent": "5~7세 어린이가 보호자 도움 없이 터치만으로 동물 이름과 소리를 배우는 가독성 중심 UI",
+    "styleDirection": "아이들의 시선을 끄는 아기자기하고 친근한 미니멀 카드형 UI를 유지하고 화면당 주요 행동 1개를 보장",
+    "contentPriority": ["image", "name", "action", "status"],
+    "wowPoint": "SoundHalo",
+    "wowEmotion": "누르는 즉시 반응한다는 즐거움과 내가 조작하고 있다는 안심감",
+    "governanceMode": "quality-baseline",
+    "fallbackPattern": "replace-current-view",
+    "baseUnit": 4,
+    "contentMaxWidth": 430,
+    "mobileFirstMinWidth": 320,
+    "mobileFirstMaxWidth": 430,
+    "primaryViewportMinWidth": 360,
+    "primaryViewportMaxWidth": 430
+  },
+  "color": {
+    "brand": {
+      "sun": "#FFC94A",
+      "sky": "#58C9FF",
+      "mint": "#6EE7B7",
+      "coral": "#FF8E72",
+      "navy": "#1F3351"
+    },
+    "surface": {
+      "page": "#FFF8E8",
+      "canvas": "#FFFDF7",
+      "cardSky": "#DDF4FF",
+      "cardMint": "#E4FFF1",
+      "cardSun": "#FFF3BF",
+      "cardCoral": "#FFE1D7",
+      "detail": "#FFFFFF",
+      "tooltip": "#1F3351",
+      "overlay": "rgba(31, 51, 81, 0.16)"
+    },
+    "text": {
+      "primary": "#1F3351",
+      "secondary": "#48607B",
+      "tertiary": "#6E8299",
+      "inverse": "#FFFFFF",
+      "disabled": "#9FB0C2"
+    },
+    "action": {
+      "primaryBg": "#FF8E72",
+      "primaryBgPressed": "#F57455",
+      "primaryFg": "#1F3351",
+      "secondaryBg": "#DDF4FF",
+      "secondaryFg": "#1F3351"
+    },
+    "border": {
+      "subtle": "#D7E5F0",
+      "strong": "#A8C1D7",
+      "focus": "#169BFF",
+      "selected": "#1F3351"
+    },
+    "icon": {
+      "primary": "#1F3351",
+      "inverse": "#FFFFFF",
+      "accent": "#005F91"
+    },
+    "status": {
+      "success": {
+        "bg": "#E6FFF1",
+        "fg": "#127A48",
+        "border": "#7DD7A8"
+      },
+      "warning": {
+        "bg": "#FFF4D6",
+        "fg": "#8D5A00",
+        "border": "#F3D36A"
+      },
+      "error": {
+        "bg": "#FFF0E6",
+        "fg": "#A95422",
+        "border": "#F6B07C"
+      },
+      "info": {
+        "bg": "#E2F4FF",
+        "fg": "#005F91",
+        "border": "#76C6F5"
+      }
+    },
+    "interaction": {
+      "pressedOverlay": "rgba(31, 51, 81, 0.08)",
+      "disabledOverlay": "rgba(31, 51, 81, 0.12)",
+      "focusRing": "rgba(22, 155, 255, 0.28)"
+    }
+  },
+  "spacing": {
+    "2xs": 4,
+    "xs": 8,
+    "sm": 12,
+    "md": 16,
+    "lg": 20,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 40,
+    "4xl": 48,
+    "5xl": 64
+  },
+  "radius": {
+    "sm": 12,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "full": 999
+  },
+  "size": {
+    "touchMin": 64,
+    "iconButton": 64,
+    "buttonHeight": 72,
+    "inputHeight": 64,
+    "cardMinWidth": 96,
+    "cardMinHeight": 104,
+    "heroImageMin": 220,
+    "tooltipMinHeight": 52
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "SUIT",
+      "fallback": "System"
+    },
+    "fontWeight": {
+      "semibold": 600,
+      "bold": 700,
+      "heavy": 800
+    },
+    "styles": {
+      "display": {
+        "fontSize": 40,
+        "lineHeight": 48,
+        "fontWeight": 800
+      },
+      "hero": {
+        "fontSize": 32,
+        "lineHeight": 40,
+        "fontWeight": 800
+      },
+      "title": {
+        "fontSize": 28,
+        "lineHeight": 36,
+        "fontWeight": 800
+      },
+      "button": {
+        "fontSize": 26,
+        "lineHeight": 32,
+        "fontWeight": 700
+      },
+      "cardLabel": {
+        "fontSize": 24,
+        "lineHeight": 30,
+        "fontWeight": 800
+      },
+      "body": {
+        "fontSize": 24,
+        "lineHeight": 32,
+        "fontWeight": 700
+      },
+      "helper": {
+        "fontSize": 20,
+        "lineHeight": 28,
+        "fontWeight": 600
+      },
+      "meta": {
+        "fontSize": 18,
+        "lineHeight": 24,
+        "fontWeight": 600
+      }
+    }
+  },
+  "shadow": {
+    "card": {
+      "color": "#1F3351",
+      "opacity": 0.12,
+      "offsetX": 0,
+      "offsetY": 8,
+      "blur": 18,
+      "spread": 0
+    },
+    "floating": {
+      "color": "#1F3351",
+      "opacity": 0.18,
+      "offsetX": 0,
+      "offsetY": 12,
+      "blur": 24,
+      "spread": 0
+    }
+  },
+  "motion": {
+    "duration": {
+      "fast": 120,
+      "normal": 180,
+      "emphasis": 260,
+      "slow": 360
+    },
+    "easing": {
+      "standard": "ease-out",
+      "entrance": "ease-out",
+      "exit": "ease-in"
+    },
+    "scale": {
+      "press": 0.98,
+      "wowPulse": 1.16
+    }
+  },
+  "breakpoint": {
+    "compact": 320,
+    "standard": 360,
+    "wide": 390,
+    "maxContent": 430,
+    "tablet": 768
+  },
+  "grid": {
+    "screenPadding": {
+      "compact": 16,
+      "standard": 16,
+      "wide": 20
+    },
+    "columnGap": {
+      "compact": 12,
+      "standard": 12,
+      "wide": 16
+    },
+    "rowGap": {
+      "compact": 12,
+      "standard": 12,
+      "wide": 16
+    },
+    "columns": {
+      "compact": 2,
+      "standard": 3,
+      "wide": 3
+    }
+  },
+  "component": {
+    "layout": {
+      "maxPrimaryActionsPerScreen": 1,
+      "maxTextBlocksPerScreen": 2,
+      "statusMessageMaxCharacters": 14,
+      "fallbackMode": "replace-current-view"
+    },
+    "card": {
+      "padding": 12,
+      "labelGap": 8,
+      "imageRatio": 0.62,
+      "selectedBorderWidth": 3
+    },
+    "button": {
+      "horizontalPadding": 24,
+      "iconGap": 12,
+      "focusBorderWidth": 3
+    },
+    "feedback": {
+      "minHeight": 52,
+      "floatingOffsetBottom": 20,
+      "emojiBadgeSize": 76,
+      "maxActions": 1
+    },
+    "soundHalo": {
+      "responseStartMs": 200,
+      "innerScaleStart": 0.92,
+      "outerRingInset": 18,
+      "outerScaleBoost": 0.08,
+      "sunOpacityMax": 0.18,
+      "skyOpacityMax": 0.12
+    },
+    "form": {
+      "fieldGap": 16,
+      "sectionGap": 24,
+      "maxVisibleFields": 3
+    },
+    "table": {
+      "rowHeight": 56,
+      "headerHeight": 52,
+      "cellPaddingX": 16,
+      "cellPaddingY": 12,
+      "stackedCardMaxWidth": 430,
+      "mobileBehavior": "stacked-card"
+    }
+  }
+}
