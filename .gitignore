@@ -10,7 +10,3 @@ coverage/
 # Generated native projects
 ios/
 android/
-
-# Downloaded media assets
-assets/sounds/
-동영상/
