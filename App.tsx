@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { useColorScheme } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 import './src/locales/i18n';
 
 import { DetailScreen } from './src/screens/DetailScreen';
@@ -22,26 +23,30 @@ export default function App(props: AppProps) {
 
   if (experience.selectedAnimal) {
     return (
-      <DetailScreen
-        animal={experience.selectedAnimal}
-        isPreparingPlayback={experience.isPreparingPlayback}
-        isPlaying={experience.isPlaying}
-        notice={experience.notice}
-        onBack={experience.closeDetail}
-        onReplay={experience.replayAnimal}
-        theme={theme}
-      />
+      <SafeAreaProvider>
+        <DetailScreen
+          animal={experience.selectedAnimal}
+          isPreparingPlayback={experience.isPreparingPlayback}
+          isPlaying={experience.isPlaying}
+          notice={experience.notice}
+          onBack={experience.closeDetail}
+          onReplay={experience.replayAnimal}
+          theme={theme}
+        />
+      </SafeAreaProvider>
     );
   }
 
   return (
-    <MainScreen
-      animals={experience.animals}
-      contentState={experience.collectionState}
-      notice={experience.notice}
-      onRetry={experience.reloadAnimals}
-      onSelect={experience.openAnimal}
-      theme={theme}
-    />
+    <SafeAreaProvider>
+      <MainScreen
+        animals={experience.animals}
+        contentState={experience.collectionState}
+        notice={experience.notice}
+        onRetry={experience.reloadAnimals}
+        onSelect={experience.openAnimal}
+        theme={theme}
+      />
+    </SafeAreaProvider>
   );
 }
